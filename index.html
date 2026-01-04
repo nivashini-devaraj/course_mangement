@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<!-- Font Family:  Opensans-->
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+	<!-- Bootstrap CSS CDN -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css">
+	
+</head>
+
+<body>
+	<!-- Header -->
+	<header class="header-wrapper">
+
+		<!-- Logo -->
+		<div class="logo-wrapper">
+			<img src="images/logo.png" alt="Logo">
+		</div>
+
+		<!-- Top Bar -->
+		<div class="top-bar">
+			Comprehensive student management system
+		</div>
+
+		<!-- Navbar -->
+		<nav class="navbar navbar-expand-lg main-navbar">
+			<div class="container-fluid">
+
+				<!-- Toggle -->
+				<button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<!-- Menu -->
+				<div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+				<ul class="navbar-nav">
+					<li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+					<li class="nav-item"><a class="nav-link" href="course.html">Course</a></li>
+					<li class="nav-item"><a class="nav-link" href="sessions.html">Sessions</a></li>
+					<li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+					<li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+				
+					<!-- Register or User Icons -->
+					<li class="d-flex align-items-center nav-item">
+						<button id="registerBtnDesktop" class="btn register-btn nav-link" 
+						data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
+						<div id="userIconsDesktop" class="d-none">
+
+							<div  class="d-lg-flex align-items-center gap-2">
+
+
+							<a href="#">
+								<img src="images/nav-icons (1).png" alt="Wishlist" class="m-2" 
+									data-bs-toggle="modal" data-bs-target="#notificationModal" alt="notification" 
+									class="m-2"> 
+							</a>
+							<a href="contact.html">
+								<img src="images/nav-icons (2).png">
+							</a>
+							<span class="dropdown register-btn">
+								<a href="#"   role="button" data-bs-toggle="dropdown" 
+										aria-expanded="false" tabindex="0" class="d-flex justify-content-center align-items-center gap-2">
+									<img src="images/pexels-cristian-rojas-8446838.png" 
+										alt="profile image" >
+									<h6 style="color: #ffffff;">RAVI</h6>
+									<img src="images/dd.png" alt="dropdown">
+								</a>
+
+								<ul class="dropdown-menu dropdown-menu-end myaccount-dropdown">
+									<li><a class="dropdown-item dotted-bottom-border" href="#">									
+										<h6>My Profile</h6>
+									</a></li>
+									<li>
+										<a class="dropdown-item dropdownitem-flex" href="myaccount.html">									
+											<h6>
+												<img class="me-1" src="images/dd-icons (1).png">
+												Accounts
+											</h6>
+										</a>
+									</li>
+									<li>
+										<a  class="dropdown-item dropdownitem-flex" href="index.html">									
+											<h6>
+												<img class="me-1" src="images/dd-icons (2).png">
+												Home
+											</h6>
+										</a>
+									</li>
+									<li>
+										<a  class="dropdown-item dropdownitem-flex" href="dashboard.html">									
+											<h6>
+												<img class="me-1" src="images/dd-icons (3).png">
+												Dashboard
+											</h6>
+										</a>
+									</li>
+									<li>
+										<a  class="dropdown-item dropdownitem-flex" href="events.html">									
+											<h6>
+												<img class="me-1" src="images/dd-icons (4).png">
+												Events
+											</h6>
+										</a>
+									</li>
+									<li>
+										<a  class="dropdown-item dropdownitem-flex" href="finance.html">									
+											<h6>
+												<img class="me-1" src="images/dd-icons (5).png">
+												Finanace
+											</h6>
+										</a>
+									</li>
+									<li>
+										<a class="dropdown-item dropdownitem-flex" href="logout.html">									
+											<h6 class="logout-dropdown">Logout</h6>
+										</a>
+									</li>
+								</ul>
+							</span>
+							</div>
+						</div>
+				</li>
+				</ul>
+				</div>
+
+			</div>
+		</nav>
+			<!-- Login Modal -->
+			<div class="modal fade"  id="registerModal" tabindex="-1" aria-hidden="true">
+				<div class="modal-dialog modal-lg ">
+				<div class="modal-content">
+					<div class="modal-header">
+					
+					</div>
+					<div class="modal-body animated-modal-bg">
+						<div class="registermodal">
+							<div class="login-form">
+								<div class="register-btn-container">
+									<h3 class="modal-title">Register Free!</h3>
+									<button
+										type="button"
+										class="btn-close"
+										data-bs-dismiss="modal"
+										aria-label="Close"
+									></button>
+								</div>
+								<input type="text" class="form-control mb-3" placeholder="Enter Your e-mail" />
+								<input type="password" class="form-control mb-3" placeholder="Password" />
+								<div class="register-btn-container">
+									<button id="loginBtn" class="btn register-btn"> Login</button>
+									<a href="#">Forgot Your Password?</a>
+								</div>
+								<div class="register-btn-container">
+									<div class="theme-line"></div>
+									<h5>Sign Up Using</h5>
+									<div class="theme-line"></div>
+								</div>
+								<div class="signin-using-container">
+									<a href="https://accounts.google.com/servicelogin?service=mail" target="_blank" ><img src="images/signin (1).png" alt="Google"></a>
+									<a href="https://auth.meta.com/" target="_blank"><img src="images/signin (2).png" alt="Meta"></a>
+									<a href="https://www.instagram.com/accounts/login/?hl=en" target="_blank" ><img src="images/signin (3).png" alt="instagram"></a>
+									<a href="https://x.com/i/flow/login?lang=en" target="_blank" ><img src="images/signin (4).png" alt="Whatsapp"></a>
+								</div>
+								<div class="register-btn-container">
+									<p>Don't have an account ?</p>    
+									<p data-bs-toggle="modal" data-bs-target="#loginModal" class="theme-text1">Create New Account</p>
+								</div>
+							</div>
+						</div>
+						<div class="login-successful-msg d-none">
+							<div class="login-successful-msg-container">
+								<h4>Login Successful</h4>
+								<img src="images/login bg (3).png" alt="Success">
+						
+							</div>
+						</div>
+					</div>
+					<div class="modal-footer">
+					</div>
+				</div>
+				</div>
+			</div>
+
+			
+			 <!--Register Modal -->
+			<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+				<div class="modal-dialog modal-lg">
+				<div class="modal-content">
+					<div class="modal-header">
+					</div>
+					<div class="modal-body  animated-modal-bg">
+					
+						<div class="loginmodal">
+							
+							<div class="register-form">
+								<div class="register-btn-container">
+									<h3 class="modal-title">Signup</h3>
+									<button
+										type="button"
+										class="btn-close"
+										data-bs-dismiss="modal"
+										aria-label="Close"
+									></button>
+								</div>
+								<input type="text" class="form-control mb-3" placeholder="Full Name" />
+								<input type="text" class="form-control mb-3" placeholder="Enter Your e-mail" />
+								<input type="password" class="form-control mb-3" placeholder="Password" />
+								<div class="register-btn-container">
+									<button class="btn register-btn" id="signup-btn"> Signup</button>
+								</div>
+								<div class="register-btn-container">
+									<p>Already Have an account?</p>    
+									<p data-bs-toggle="modal" data-bs-target="#registerModal" class="theme-text1">Login</p>
+								</div>
+							</div>
+						</div>
+						<div class="signup-successful-msg d-none">
+							<div class="signup-successful-msg-container">
+								<h4>Signup Successful</h4>
+							<img src="images/login bg (3).png" alt="Success">
+							</div>	
+						</div>
+					</div>
+				</div>
+				</div>
+			</div>
+
+			<!--Notification  Modal -->
+			<div class="modal fade" id="notificationModal" tabindex="-1" aria-hidden="true">
+				<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header notification-bg">
+					<h5 class="modal-title"></h5>
+					<button
+						type="button"
+						class="btn-close"
+						data-bs-dismiss="modal"
+						aria-label="Close"
+					></button>
+					</div>
+					<div class="modal-body notification-bg">
+						<p>Attendance Alert:</p>
+						<p>"Your attendance has fallen below 75%. Please attend 
+							upcoming classes regularly."</p>
+						<p>Event Notification:</p>
+						<p>"Cultural Fest 2025 registrations are now open! Join 
+							before Nov 10th."</p>
+						<div class="modal-footer notification-bg">
+					</div>
+				</div>
+				</div>
+			</div>
+	</header>
+
+	<!-- hero section -->
+	<section class="d-flex justify-content-center align-items-center gap-3 flex-wrap mt-5">
+		<h1 class="platform-title">The #1 Platform for Modern Schools</h1>
+		  <div class="top-info-input">
+            <img src="images/search.png" alt="Search icon">
+            <input type="text" placeholder="Search Information">
+        </div>
+	</section>
+	<section class="hero">
+
+		<div class="hero-left">
+			
+
+			<h2 class="animated-text">Streamline Your SChool Management</h2>
+
+			<p>
+				EduFlow provides an all-in-one solution to manage student data,
+				track academic progress, and enhance communication between teachers,
+				students, and parents.
+			</p>
+
+			<div class="hero-buttons">
+				<a href="dashboard.html" class="primary-btn">Go to Dashboard Now</a>
+
+				<a href="contact.html" class="enquiry-link">
+					Enquiry
+					<img src="images/arrow.png" alt="Arrow" class="arrow-animate">
+				</a>
+			</div>
+		</div>
+
+		<div class="hero-right">
+			<div class="image-slider">
+				<img src="images/hero (1).png" class="slide active">
+				<img src="images/hero (2).png" class="slide">
+			</div>
+		</div>
+
+	</section>
+
+	<!-- Features section -->
+	<section class="features-section">
+
+		<h2 class="features-title">Powerful Features</h2>
+		<p class="features-subtitle">
+			Everything you need to manage your institution effectively
+		</p>
+
+		<div class="features-grid">
+
+			<div class="feature-card">
+				<div class="icon"><img src="images/features (1).png"></div>
+				<h3>Student Management</h3>
+				<p>
+					Easily manage student profiles, enrollment, and personal
+					information in one centralized system.
+				</p>
+			</div>
+
+			<div class="feature-card ">
+				<div class="icon"><img src="images/features (2).png"></div>
+				<h3>Course Administration</h3>
+				<p>
+					Create and manage courses, assign instructors, and track
+					curriculum progress effortlessly.
+				</p>
+			</div>
+
+			<div class="feature-card">
+				<div class="icon"><img src="images/features (5).png"></div>
+				<h3>Performance Analytics</h3>
+				<p>Track student performance with detailed analytics and comprehensive reporting tools.
+
+				</p>
+			</div>
+
+			<div class="feature-card">
+				<div class="icon"><img src="images/features (3).png"></div>
+				<h3>Attendance Tracking</h3>
+				<p>Monitor student attendance with real-time tracking and automated notifications.
+					</p>
+			</div>
+
+			<div class="feature-card">
+				<div class="icon"><img src="images/features (4).png"></div>
+				<h3>Secure & Reliable</h3>
+				<p>Enterprise-grade security ensures your data is always protected and accessible.
+					</p>
+			</div>
+
+			<div class="feature-card">
+				<div class="icon">
+					<img src="images/features (6).png">
+				</div>
+				<h3>Grade Management</h3>
+				<p>Streamline grading processes with automated calculations and easy grade distribution.
+					</p>
+			</div>
+
+		</div>
+	</section>
+
+
+	<!-- Stats -->
+        <div class="stats">
+        <div class="card">
+             <div class="card-innerflex">
+                <img src="images/d-icons (1).png" alt="icon" class="icon-frame">
+                <p class="green-bg">+2 new</p>
+            </div>
+            <h2>6</h2>
+            <p class="lg-text">current</p>
+            <p>Courses in Progress</p>
+        </div>
+        <div class="card">
+            <div class="card-innerflex">
+                <img src="images/d-icons (2).png" alt="icon" class="icon-frame">
+                <p class="gery-bg">Total</p>
+            </div>
+            <h2>85%</h2>
+            <p class="lg-text">current</p>
+            <p>Attendance Rate</p>
+        </div>
+        <div class="card">
+             <div class="card-innerflex">
+                <img src="images/d-icons (3).png" alt="icon" class="icon-frame">
+                <p class="green-bg">+0.2</p>
+            </div>
+            <h2>3.8</h2>
+            <p class="lg-text">current</p>
+            <p>CGPA</p>
+        </div>
+        <div class="card">
+             <div class="card-innerflex">
+                <img src="images/d-icons (4).png" alt="icon" >
+                <p class="yellow-bg">2 Pending</p>
+            </div>
+            <h2>12</h2>
+            <p class="lg-text">current</p>
+            <p>Completed Tasks</p>
+        </div>
+        </div>
+
+
+	<section class="status-wrapper">
+			<!-- Courses -->
+			<section class="courses">
+				<div class="section-header">
+				<h3>Current Courses</h3>
+				<a href="#" class="blue-text">View All</a>
+				</div>
+
+				<div class="course">
+				<h4><img src="images/d-icons (9).png" alt="icon" class="me-2">Advanced Algorithms</h4>
+				<p>Prof. Sarah Jenkins · Mon, Wed 10:00 AM</p>
+				<div class="progress-wrapper">
+					<div class="progress-label">75%</div>
+
+					<div class="progress-bar">
+						<div class="progress-fill"></div>
+					</div>
+				</div>
+				</div>
+
+				<div class="course">
+				<h4><img src="images/d-icons (8).png" alt="icon" class="me-2"> Database Systems</h4>
+				<p>Prof. Michael Chen · Tue, Thu 02:00 PM</p>
+				
+				<div class="progress-wrapper">
+				<div class="progress-label">75%</div>
+
+				<div class="progress-bar">
+					<div class="progress-fill"></div>
+				</div>
+				</div>
+			
+				
+				</div>
+
+				<div class="course">
+				<h4> <img src="images/d-icons (7).png" alt="icon" class="me-2"> User Interface Design</h4>
+				<p>Prof. Emily Ross · Fri 09:00 AM</p>
+				<div class="progress-wrapper">
+					<div class="progress-label">75%</div>
+
+					<div class="progress-bar">
+						<div class="progress-fill"></div>
+					</div>
+				</div>
+				</div>
+			</section>
+			<!-- Schedule -->
+			<section class="schedule">
+				<h3>Today's Schedule</h3>
+
+				<div class="schedule-wrapper">
+					<div class="schedule-icon1"></div>
+					<div class="time green">
+						<strong>09:00 AM - 10:30 AM</strong>
+						<p>UI Design Workshop</p>
+						<p class="grey-text"><img src="images/d-icons (5).png" alt="icon" class="me-2"> Room 302, Design Wing </p>
+					</div>
+				</div>
+
+				
+				<div class="schedule-wrapper">
+					<div class="schedule-icon2"></div>
+					<div class="time  ">
+					<strong>09:00 AM - 10:30 AM</strong>
+					<p>Database Lab</p>
+					<p class="grey-text"><img src="images/d-icons (5).png" alt="icon" class="me-2">Computer Lab 4</p>
+					</div>
+				</div>
+
+				
+				<div class="schedule-wrapper">
+					<div class="schedule-icon3"></div>
+					<div class="time">
+					<strong>02:00 PM - 03:30 PM</strong>
+					<p>Lunch Break</p>
+					<p class="grey-text"><img src="images/d-icons (6).png" alt="icon" class="me-2">Cafeteria </p>
+					</div>
+				</div>
+			</section>
+
+			<!-- Assignments -->
+			<section class="assignments">
+				<h3>Assignments Due</h3>
+
+				<div class="assign">
+					<div>
+						<p>Algorithm Analysis Report</p>
+						<span>Due in 2 days</span>
+					</div>
+					<h6 class="high">High</h6>
+				</div>
+				<button class="assign-button">Submit now</button>
+				<div class="assign">
+					<div>
+						<p>UX Case Study</p>
+						<span>Due in 2 days</span>
+					</div>
+					<h6 class="medium">Medium</h6>
+				</div>
+			</section>
+	</section>
+
+	<!-- Academic container -->
+	<section class="academic-container">
+		<div>
+			<h3>Academic Performance</h3>
+			<p>Your average grades over the last semester</p>
+		</div>
+	</section>
+
+	<!-- Support container -->
+
+	<section class="support-container">
+		<div>
+			<h5> 10K+</h5>
+			<p>Active Students</p>
+		</div>
+		<div>
+			<h5> 500+</h5>
+			<p>Institutions</p>
+		</div>
+
+		<div>
+			<h5> 98%</h5>
+			<p>Satisfaction Rate</p>
+		</div>
+		<div>
+			<h5>24/7</h5>
+			<p>Support</p>
+		</div>
+	</section>
+
+
+	<!-- Reviews section -->
+	<h3 class="text-center m-3">What Our Users Say</h3>
+	<p class="text-center m-3">Trusted by educational institutions worldwide</p>
+
+
+	<section class="testimonials">
+
+		<div class="testimonial-card">
+			<img src="images/stars (1).png" class="stars blue-stars">
+			<img src="images/stars (2).png" class="stars white-stars">
+
+			<img src="images/Photo by Javier Reyes.png" class="avatar">
+
+			<p class="quote">
+				"EduManage has transformed how we handle student data. It's intuitive,
+				powerful, and saves us countless hours every week."
+			</p>
+
+			<h4>Dr. Sarah Johnson</h4>
+			<span>Dean, Springfield University</span>
+		</div>
+
+		<div class="testimonial-card">
+			<img src="images/stars (1).png" class="stars blue-stars">
+			<img src="images/stars (2).png" class="stars white-stars">
+
+
+			<img src="images/Photo by Javier Reyes (1).png" class="avatar">
+
+			<p class="quote">
+				"The attendance tracking and grade management features are game-changers.
+				Highly recommend for any educational institution."
+			</p>
+
+			<h4>Dr. Matt Henry</h4>
+			<span>Principal, Riverside Academy</span>
+		</div>
+
+		<div class="testimonial-card">
+			<img src="images/stars (1).png" class="stars blue-stars">
+			<img src="images/stars (2).png" class="stars white-stars">
+
+			<img src="images/Photo by Javier Reyes (2).png" class="avatar">
+
+			<p class="quote">
+				"Outstanding support and constant improvements. EduManage grows with our
+				needs and adapts to our workflow perfectly."
+			</p>
+
+			<h4>Dr. James Anderson</h4>
+			<span>Administrator, Central College</span>
+		</div>
+
+	</section>
+
+
+	<!-- Transform Section -->
+	 
+	<div class="transform-container">
+		<h3>Ready to Transform Your Institution?</h3>
+		<p>Join thousands of institutions already using EduManage to streamline their operations.
+			</p>
+		<div class="btn get-started">Get started </div>
+	</div>
+
+	<!-- FAQ -->
+
+	<div class="container my-5">
+	<div class="accordion custom-accordion" id="faqAccordion">
+
+		<!-- Q1 -->
+		<div class="accordion-item">
+		<h2 class="accordion-header">
+			<button class="accordion-button collapsed custom-btn"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#q1">
+			Q1. Do I get a certificate after completing a course?
+			<span class="icon-circle ms-auto">
+				<span class="arrow"></span>
+			</span>
+			</button>
+		</h2>
+		<div id="q1" class="accordion-collapse collapse">
+			<div class="accordion-body">
+			EduTrack is a student management system used to track academic activities.
+			</div>
+		</div>
+		</div>
+
+		<!-- Q2 -->
+		<div class="accordion-item">
+		<h2 class="accordion-header">
+			<button class="accordion-button collapsed custom-btn"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#q2">
+			Q2.How long will I have access to the course?
+			<span class="icon-circle ms-auto">
+				<span class="arrow"></span>
+			</span>
+			</button>
+		</h2>
+		<div id="q2" class="accordion-collapse collapse">
+			<div class="accordion-body">
+			EduTrack can be used by students, teachers, and institutions.
+			</div>
+		</div>
+		</div>
+
+		<!-- Q3 -->
+		<div class="accordion-item">
+		<h2 class="accordion-header">
+			<button class="accordion-button collapsed custom-btn"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#q3">
+			Q3. Are the courses self-paced or scheduled?
+			<span class="icon-circle ms-auto">
+				<span class="arrow"></span>
+			</span>
+			</button>
+		</h2>
+		<div id="q3" class="accordion-collapse collapse">
+			<div class="accordion-body">
+			Yes, EduTrack is fully cloud-based.
+			</div>
+		</div>
+		</div>
+
+		<!-- Q4 -->
+		<div class="accordion-item">
+		<h2 class="accordion-header">
+			<button class="accordion-button collapsed custom-btn"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#q4">
+			4. How can I contact the instructor if I have questions?
+			<span class="icon-circle ms-auto">
+				<span class="arrow"></span>
+			</span>
+			</button>
+		</h2>
+		<div id="q4" class="accordion-collapse collapse">
+			<div class="accordion-body">
+			Yes, you can track attendance and grades online.
+			</div>
+		</div>
+		</div>
+
+	</div>
+	</div>
+
+
+
+	<!-- Footer -->
+    <footer>
+		<div class="footer-wrapper">
+			<div class="footer-grid1">
+				<div class="footer-links">
+					<a class="navbar-brand me-4 d-flex flex-column align-items-center" href="#">
+						<img src="images/logo.png" alt="Logo">
+					</a>
+				</div>
+				<div class="footer-links">
+					<h2>Edu manage</h2>
+					<p>Modern student management system for educational 
+						institutions.</p>
+				</div>
+			</div>
+			<div class="footer-grid">
+					<div class="footer-links">
+						<h5> Home </h5>
+						<a href="#">Dashboard </a>
+						<a href="#">Contact </a>
+						<a href="#">About us </a>
+						<a href="#">Event</a>
+
+					</div>
+					<div class="footer-links">
+						<h5>Support  </h5>
+						<a href="#">Help Center   </a>
+						<a href="#">FAQ</a>
+						<a href="#">Status</a>
+					</div>
+					
+					<div class="footer-links">
+						<h5>Follow Us on</h5>
+						<div class="social-links">
+							<a href="https://Whatsapp.com/" target="_blank" ><img src="images/social (1).png" alt="Whatsapp"></a>
+							<a href="https://google.com/" target="_blank" ><img src="images/social (2).png" alt="google"></a>
+							<a href="https://www.facebook.com/" target="_blank"><img src="images/social (3).png" alt="Meta"></a>
+							<a href="https://www.x.com/" target="_blank" ><img src="images/social (4).png" alt="X"></a>
+						</div>
+					</div>
+			</div>
+       </div>
+		<div class="copyright-container">
+			<p>© 2025 EduManage. All rights reserved.</p>
+		</div>
+    </footer>
+
+	<!-- Bootstrap Bundle with Popper -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="js/script.js"></script>
+</body>
+</html>
